@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>د. محمد منصور — استشاري أمراض جلدية وتناسلية</title>
+<meta name="description" content="د. محمد منصور، استشاري أمراض جلدية وتناسلية بخبرة تتجاوز 30 عامًا: ليزر، كي بالتبريد، حقن بجهاز الدرموجيت، وعيادتان في مدينة نصر.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root{
+  --paper:#F7F6F3;--card:#FFFDF9;--ink:#1A1A1A;--mute:#6B665C;--rule:#E7E2D8;
+  --teal:#123B36;--gold:#C9A227;--gold-soft:#F1E7C9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;padding-top:26px;background:var(--paper);color:var(--ink);
+  font-family:'IBM Plex Sans Arabic','Inter',sans-serif;font-size:18px;line-height:1.9;letter-spacing:0}
+h1,h2,h3{margin:0;font-family:'Noto Kufi Arabic','IBM Plex Sans Arabic',sans-serif;font-weight:700;line-height:1.55;letter-spacing:0}
+p{margin:0}
+a{color:inherit}
+.num{font-family:'Inter',sans-serif;font-feature-settings:"tnum";letter-spacing:0}
+.dbar{position:fixed;top:0;left:0;right:0;height:26px;display:flex;align-items:center;justify-content:center;
+  font-size:12.5px;background:var(--gold-soft);color:#5A4E2E;border-bottom:1px solid var(--rule);z-index:90}
+.skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--teal);color:#fff;padding:12px 18px;z-index:120}
+.skip:focus{inset-inline-start:12px}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:24px}
+
+/* header */
+.hd{position:sticky;top:26px;z-index:80;background:rgba(247,246,243,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.hd__in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand__mark{width:44px;height:44px;flex:0 0 44px;border-radius:50%;background:var(--teal);color:#fff;
+  display:grid;place-items:center;font-family:'Noto Kufi Arabic',sans-serif;font-size:15px}
+.brand__n{font-family:'Noto Kufi Arabic',sans-serif;font-size:17px;line-height:1.4;white-space:nowrap}
+.brand__s{font-size:12.5px;color:var(--mute);line-height:1.6}
+.official{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1.5px solid var(--teal);
+  color:var(--teal);text-decoration:none;font-size:14px;white-space:nowrap;border-radius:2px}
+.official .num{direction:ltr;display:inline-block}
+
+/* hero */
+.hero{padding-block:86px 0}
+.hero__in{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:start}
+.hero__in>*{min-width:0}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--teal);
+  border:1px solid var(--rule);background:var(--card);padding:8px 15px;border-radius:999px}
+.kick::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block}
+h1{font-size:clamp(27px,3.6vw,47px);margin-block:26px 18px;max-width:20ch}
+h1 b{color:var(--teal);font-weight:700}
+.lede{font-size:clamp(16.5px,1.5vw,19px);color:#332F28;max-width:50ch}
+.hero__act{display:flex;flex-wrap:wrap;gap:12px;margin-block-start:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;text-decoration:none;
+  font-size:15.5px;border:1.5px solid var(--teal);border-radius:999px}
+.btn--fill{background:var(--teal);color:#fff}
+.btn--line{color:var(--teal)}
+
+/* spec card */
+.spec{background:var(--card);border:1px solid var(--rule);padding:26px 24px;border-radius:4px;position:relative}
+.spec::before{content:"";position:absolute;inset-block-start:0;inset-inline-start:0;width:64px;height:3px;background:var(--gold)}
+.spec h2{font-size:13px;color:var(--mute);font-weight:500;font-family:'IBM Plex Sans Arabic',sans-serif;margin-block-end:10px}
+.spec dl{margin:0;display:grid;grid-template-columns:1fr;gap:0}
+.spec dt{font-size:13px;color:var(--mute);padding-block-start:14px;border-block-start:1px solid var(--rule);margin-block-start:14px}
+.spec dt:first-of-type{border-block-start:0;margin-block-start:0;padding-block-start:0}
+.spec dd{margin:2px 0 0;font-size:16px;font-family:'Noto Kufi Arabic',sans-serif;font-size:15px;line-height:1.7}
+.spec dd small{display:block;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:13.5px;color:var(--mute);font-weight:400}
+
+/* band */
+.band{margin:84px 0 0}
+.band img{display:block;width:100%;height:clamp(230px,33vw,430px);object-fit:cover;object-position:50% 46%}
+
+/* section shell */
+.sec{padding-block:96px 0}
+.sec__hd{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  border-block-end:1px solid var(--rule);padding-block-end:20px}
+.sec__hd h2{font-size:clamp(23px,2.5vw,33px)}
+.sec__hd p{font-size:14px;color:var(--mute);max-width:44ch}
+
+/* timeline */
+.tl{margin-block-start:34px}
+.tl__bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-block-end:18px}
+.tl__count{font-family:'Inter',sans-serif;font-size:13px;color:var(--mute);direction:ltr}
+.tl__count b{color:var(--teal);font-weight:600}
+.tl__nav{display:flex;gap:8px}
+.tl__nav button{width:46px;height:46px;border:1.5px solid var(--rule);background:var(--card);color:var(--teal);
+  font-size:18px;cursor:pointer;border-radius:50%;display:grid;place-items:center;transition:border-color .2s,background .2s}
+.tl__nav button:hover{border-color:var(--teal);background:#fff}
+.tl__nav button:disabled{opacity:.35;cursor:default}
+.tl__track{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;
+  border-block-start:2px solid var(--teal);padding-block-start:0}
+.tl__track::-webkit-scrollbar{display:none}
+.tl__item{flex:0 0 33.3333%;scroll-snap-align:start;padding:26px 26px 30px;border-inline-start:1px solid var(--rule);position:relative}
+.tl__item:first-child{border-inline-start:0}
+.tl__item::before{content:"";position:absolute;inset-block-start:-7px;inset-inline-start:26px;width:11px;height:11px;
+  border-radius:50%;background:var(--paper);border:2px solid var(--teal)}
+.tl__item:first-child::before{background:var(--gold);border-color:var(--gold)}
+.tl__yr{font-family:'Inter',sans-serif;font-size:12.5px;color:var(--gold);letter-spacing:0}
+.tl__item h3{font-size:16.5px;margin-block:8px 6px;line-height:1.65}
+.tl__item p{font-size:14.5px;color:var(--mute);line-height:1.8}
+.tl__prog{height:2px;background:var(--rule);margin-block-start:16px;position:relative;overflow:hidden}
+.tl__prog i{position:absolute;inset-block:0;inset-inline-start:0;background:var(--teal);width:33%;transition:width .2s,inset-inline-start .2s}
+
+/* services */
+.svc{margin-block-start:34px;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.svc__c{background:var(--card);padding:28px 26px 30px}
+.svc__c h3{font-size:18px;color:var(--teal)}
+.svc__c .tags{display:flex;flex-wrap:wrap;gap:8px;margin-block-start:16px;padding:0;list-style:none}
+.svc__c .tags li{font-size:13.5px;padding:6px 13px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:#3A352C}
+.svc__c p{margin-block-start:14px;font-size:14.5px;color:var(--mute);line-height:1.8}
+
+/* booking strip (style signature) */
+.book{margin-block-start:34px;background:var(--teal);color:#F2EFE6;padding:30px 28px;border-radius:4px}
+.book h3{font-size:19px;color:#fff}
+.book p{font-size:14px;color:#CBD8D2;margin-block-start:6px}
+.book__row{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:12px;margin-block-start:20px}
+.book label{display:block;font-size:12.5px;color:#B7C8C2;margin-block-end:6px}
+.book select{width:100%;min-height:48px;padding:0 12px;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:14.5px;
+  color:var(--ink);background:#FFFDF9;border:1px solid #2C5B54;border-radius:2px}
+.book button{min-height:48px;padding:0 22px;background:var(--gold);color:#221E0C;border:0;border-radius:999px;
+  font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;cursor:pointer;align-self:end;white-space:nowrap}
+.book__out{font-size:13.5px;color:#D8E2DE;margin-block-start:14px;min-height:22px}
+.book__out b{color:#fff;font-weight:500}
+
+/* locations */
+.locs{margin-block-start:34px;display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.loc{background:var(--card);border:1px solid var(--rule);padding:28px 26px;border-radius:4px}
+.loc__k{font-size:12.5px;color:var(--gold);font-family:'Inter',sans-serif}
+.loc h3{font-size:17.5px;margin-block:10px 12px}
+.loc p{font-size:14.5px;color:#3A352C;line-height:1.85}
+.loc .hrs{margin-block-start:16px;padding-block-start:14px;border-block-start:1px solid var(--rule);font-size:14.5px}
+.loc .hrs span{display:block;font-size:13px;color:var(--mute)}
+.loc .hrs b{font-family:'Inter',sans-serif;font-weight:600;color:var(--teal);direction:ltr;display:inline-block}
+
+/* contact */
+.cnt{margin-block-start:34px;display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.cnt a{display:block;background:var(--card);border:1px solid var(--rule);padding:24px;text-decoration:none;border-radius:4px}
+.cnt a:hover{border-color:var(--teal)}
+.cnt span{display:block;font-size:13px;color:var(--mute)}
+.cnt strong{display:block;font-family:'Inter',sans-serif;font-size:19px;font-weight:600;color:var(--teal);
+  margin-block-start:6px;direction:ltr;text-align:right}
+.cnt .ar{font-family:'Noto Kufi Arabic',sans-serif;font-size:16px;direction:rtl;text-align:right}
+
+/* footer */
+.ft{margin-block-start:96px;border-block-start:1px solid var(--rule);padding-block:34px 44px;background:#F2F0EB}
+.ft__in{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:flex-start}
+.ft p{font-size:13px;color:var(--mute);max-width:62ch;line-height:1.8}
+.ft a{color:var(--teal)}
+.ft .num{direction:ltr;display:inline-block}
+
+@media (max-width:1000px){
+  .hero__in{grid-template-columns:1fr;gap:32px}
+  .tl__item{flex-basis:50%}
+  .book__row{grid-template-columns:repeat(2,1fr)}
+  .book button{grid-column:1/-1}
+}
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero{padding-block:52px 0}
+  .brand__s{display:none}
+  .band{margin-block-start:56px}
+  .sec{padding-block:64px 0}
+  .svc,.locs,.cnt{grid-template-columns:1fr}
+  .tl__item{flex-basis:86%}
+  .tl__prog{display:none}
+}
+@media (max-width:520px){
+  .wrap{padding-inline:18px}
+  .brand__n{font-size:15px;white-space:nowrap}
+  .brand__mark{width:38px;height:38px;flex:0 0 38px;font-size:13px}
+  .official{padding:0 12px;font-size:12.5px}
+  .hero__act .btn{width:100%}
+  .book{padding:24px 20px}
+  .cnt strong{font-size:17px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div class="dbar" role="note">نسخة تجريبية غير رسمية</div>
+
+<header class="hd">
+  <div class="wrap hd__in">
+    <a class="brand" href="#main">
+      <span class="brand__mark" aria-hidden="true">م.م</span>
+      <span>
+        <span class="brand__n">د. محمد منصور</span>
+        <span class="brand__s">استشاري أمراض جلدية وتناسلية</span>
+      </span>
+    </a>
+    <a class="official" href="https://skinclinic.care" rel="noopener">الموقع الرسمي</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div>
+        <span class="kick">خبرة تتجاوز 30 عامًا في الأمراض الجلدية</span>
+        <h1>الجلد ليس سطحًا فقط، <b>بل سجل يُقرأ</b> قبل أن يُعالج.</h1>
+        <p class="lede">د. محمد منصور، استشاري أمراض جلدية وتناسلية، كبير الاستشاريين بمستشفى الحوض المرصود وكبير استشاريين برئاسة مجلس الوزراء. يعمل بالليزر والكي بالتبريد والحقن بجهاز الدرموجيت، ويستقبل في عيادتين بمدينة نصر.</p>
+        <div class="hero__act">
+          <a class="btn btn--fill" href="#book">اختر الخدمة والعيادة</a>
+          <a class="btn btn--line" href="#career">السجل المهني</a>
+        </div>
+      </div>
+      <aside class="spec">
+        <h2>ملخص سريع</h2>
+        <dl>
+          <dt>الموقع الحالي</dt>
+          <dd>كبير الاستشاريين<small>مستشفى الحوض المرصود</small></dd>
+          <dt>عمل حكومي</dt>
+          <dd>كبير استشاريين<small>رئاسة مجلس الوزراء</small></dd>
+          <dt>العيادات</dt>
+          <dd>عيادتان<small>شارع الطيران · عزبة شلبي</small></dd>
+          <dt>الخدمات المنشورة</dt>
+          <dd>ليزر · كي بالتبريد<small>وحقن بجهاز الدرموجيت</small></dd>
+        </dl>
+      </aside>
+    </div>
+    <figure class="band">
+      <img src="assets/img/band-laser.jpg" alt="جهاز ليزر طبي بيد الطبيب داخل عيادة جلدية" width="1800" height="900" loading="lazy">
+    </figure>
+  </section>
+
+  <section class="sec" id="career">
+    <div class="wrap">
+      <div class="sec__hd">
+        <h2>السجل المهني</h2>
+        <p>المواقع الستة التي ينشرها الموقع الرسمي، من الأحدث إلى الأقدم. اسحب الشريط أو استخدم السهمين.</p>
+      </div>
+      <div class="tl">
+        <div class="tl__bar">
+          <div class="tl__count" aria-hidden="true"><b id="tlNow">01</b> / 06</div>
+          <div class="tl__nav">
+            <button type="button" id="tlPrev" aria-label="الموقع الأحدث">&#8250;</button>
+            <button type="button" id="tlNext" aria-label="الموقع الأقدم">&#8249;</button>
+          </div>
+        </div>
+        <div class="tl__track" id="tlTrack" tabindex="0" role="group" aria-label="السجل المهني، ستة مواقع">
+          <article class="tl__item">
+            <span class="tl__yr num">01</span>
+            <h3>كبير الاستشاريين</h3>
+            <p>مستشفى الحوض المرصود للأمراض الجلدية.</p>
+          </article>
+          <article class="tl__item">
+            <span class="tl__yr num">02</span>
+            <h3>كبير استشاريين</h3>
+            <p>رئاسة مجلس الوزراء.</p>
+          </article>
+          <article class="tl__item">
+            <span class="tl__yr num">03</span>
+            <h3>رئيس قسم سابق</h3>
+            <p>قسم الجلدية بمستشفى الحوض المرصود.</p>
+          </article>
+          <article class="tl__item">
+            <span class="tl__yr num">04</span>
+            <h3>رئيس قسم الجلدية</h3>
+            <p>مستشفى ندولا المركزي.</p>
+          </article>
+          <article class="tl__item">
+            <span class="tl__yr num">05</span>
+            <h3>استشاري</h3>
+            <p>مستشفى الجامعة التعليمي، لوزاكا، زامبيا.</p>
+          </article>
+          <article class="tl__item">
+            <span class="tl__yr num">06</span>
+            <h3>خبير الجذام والأمراض المنقولة جنسيًا</h3>
+            <p>ضمن أكثر من 30 عامًا من العمل في تخصص الجلدية.</p>
+          </article>
+        </div>
+        <div class="tl__prog" aria-hidden="true"><i id="tlProg"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec__hd">
+        <h2>الخدمات كما ينشرها الموقع الرسمي</h2>
+        <p>لا تُضاف خدمات أو أسعار أو مدد غير مذكورة في المصدر.</p>
+      </div>
+      <div class="svc">
+        <div class="svc__c">
+          <h3>الليزر</h3>
+          <ul class="tags">
+            <li>إزالة الشعر</li><li>الوحمات الدموية</li><li>البهاق</li>
+            <li>آثار حب الشباب</li><li>البقع الداكنة</li><li>الوشم</li>
+          </ul>
+          <p>الليزر هو المحور الأول في العيادة، ويُستخدم للحالات الست المنشورة.</p>
+        </div>
+        <div class="svc__c">
+          <h3>الكي بالتبريد</h3>
+          <ul class="tags"><li>السنط</li><li>الدياثرمي</li></ul>
+          <p>طريقة ثانية منشورة إلى جانب الليزر.</p>
+        </div>
+        <div class="svc__c">
+          <h3>الحقن بجهاز الدرموجيت</h3>
+          <ul class="tags"><li>الثعلبة</li><li>البهاق</li><li>الحزاز</li></ul>
+          <p>ثلاث حالات منشورة تُعالج بالحقن بالجهاز.</p>
+        </div>
+        <div class="svc__c">
+          <h3>الاستشارة والمتابعة</h3>
+          <ul class="tags"><li>عبر واتساب</li><li>في بعض الحالات</li></ul>
+          <p>الموقع يذكر أن المتابعة عبر واتساب متاحة في بعض الحالات، دون تحديد شروطها.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="book">
+    <div class="wrap">
+      <div class="sec__hd">
+        <h2>اختر الخدمة والعيادة</h2>
+        <p>ثلاثة اختيارات، ثم رسالة واتساب جاهزة على الرقم المنشور.</p>
+      </div>
+      <div class="book">
+        <h3>حجز مبدئي</h3>
+        <p>لا يُرسل شيء قبل ضغطك على الزر، والرسالة تُفتح في واتساب لتراجعها أولًا.</p>
+        <div class="book__row">
+          <div>
+            <label for="bSvc">الخدمة</label>
+            <select id="bSvc">
+              <option value="ليزر">ليزر</option>
+              <option value="كي بالتبريد">كي بالتبريد</option>
+              <option value="حقن بجهاز الدرموجيت">حقن بجهاز الدرموجيت</option>
+              <option value="استشارة">استشارة</option>
+            </select>
+          </div>
+          <div>
+            <label for="bLoc">العيادة</label>
+            <select id="bLoc">
+              <option value="شارع الطيران">شارع الطيران (حماية)</option>
+              <option value="عزبة شلبي">أول شارع الفرن، عزبة شلبي</option>
+            </select>
+          </div>
+          <div>
+            <label for="bTime">الوقت المنشور</label>
+            <select id="bTime">
+              <option value="السبت أو الاثنين، 4-6 مساءً">السبت أو الاثنين، 4-6 م</option>
+              <option value="بعد 7 مساءً">بعد 7 م</option>
+            </select>
+          </div>
+          <button type="button" id="bGo">أرسل على واتساب</button>
+        </div>
+        <div class="book__out" id="bOut" role="status">لم يُختر شيء بعد.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="clinics">
+    <div class="wrap">
+      <div class="sec__hd">
+        <h2>العيادتان</h2>
+        <p>العنوانان والمواعيد كما هي منشورة، دون إضافة.</p>
+      </div>
+      <div class="locs">
+        <div class="loc">
+          <span class="loc__k num">A</span>
+          <h3>٢٠ شارع الطيران</h3>
+          <p>الدور الأرضي، بجوار معرض سيارات الطيران، قرب مسجد رابعة — مجمع عيادات حماية.</p>
+          <div class="hrs">
+            <b>السبت والاثنين · 4 – 6 م</b>
+            <span>المواعيد المنشورة لهذه العيادة.</span>
+          </div>
+        </div>
+        <div class="loc">
+          <span class="loc__k num">B</span>
+          <h3>أول شارع الفرن (عزبة شلبي)</h3>
+          <p>العيادة الثانية المذكورة على الموقع.</p>
+          <div class="hrs">
+            <b>7 – 9 م</b>
+            <span>الموقع ينشر التوقيت دون تحديد الأيام، فلم تُضف أيام من عندنا.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="sec__hd">
+        <h2>التواصل</h2>
+        <p>الرقم والبريد المنشوران على الموقع الرسمي.</p>
+      </div>
+      <div class="cnt">
+        <a href="https://wa.me/201002412307" rel="noopener">
+          <span>واتساب</span>
+          <strong>0100 241 2307</strong>
+        </a>
+        <a href="mailto:sedi_mansour@hotmail.com">
+          <span>البريد الإلكتروني</span>
+          <strong>sedi_mansour@hotmail.com</strong>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap ft__in">
+    <p>هذه صفحة تجريبية غير رسمية أُعدّت لعرض تصميم، وليست الموقع الرسمي للعيادة. كل المعلومات مأخوذة من الموقع الرسمي <a href="https://skinclinic.care" rel="noopener">skinclinic.care</a>، والمرجع في أي تفاصيل هو الموقع الرسمي والعيادة.</p>
+    <p>د. محمد منصور · استشاري أمراض جلدية وتناسلية · مدينة نصر</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var track=document.getElementById('tlTrack'),prev=document.getElementById('tlPrev'),next=document.getElementById('tlNext'),
+      now=document.getElementById('tlNow'),prog=document.getElementById('tlProg'),items=track.querySelectorAll('.tl__item');
+
+  function step(){ var it=items[0]; return it? it.getBoundingClientRect().width : track.clientWidth; }
+  function rtl(){ return getComputedStyle(track).direction==='rtl'; }
+  function pad(n){ return (n<10?'0':'')+n; }
+  function sync(){
+    var w=step(), pos=Math.abs(track.scrollLeft), idx=Math.round(pos/Math.max(w,1));
+    if(idx>items.length-1) idx=items.length-1;
+    if(idx<0) idx=0;
+    now.textContent=pad(idx+1);
+    var max=Math.abs(track.scrollWidth-track.clientWidth);
+    var ratio=max>0?Math.min(1,pos/max):1;
+    if(prog){ prog.style.width=(100/items.length)+'%'; prog.style.insetInlineStart=(ratio*(100-100/items.length))+'%'; }
+    prev.disabled = pos<=1;
+    next.disabled = pos>=max-1;
+  }
+  function go(dir){
+    var w=step();
+    track.scrollBy({left:(rtl()? -1:1)*dir*w, behavior:'smooth'});
+  }
+  next.addEventListener('click',function(){ go(1); });
+  prev.addEventListener('click',function(){ go(-1); });
+  track.addEventListener('scroll',sync,{passive:true});
+  window.addEventListener('resize',sync);
+  track.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){ e.preventDefault(); go(1); }
+    if(e.key==='ArrowRight'){ e.preventDefault(); go(-1); }
+  });
+  sync();
+
+  var svc=document.getElementById('bSvc'),loc=document.getElementById('bLoc'),tim=document.getElementById('bTime'),
+      out=document.getElementById('bOut'),go2=document.getElementById('bGo');
+  function line(){
+    return 'حجز مبدئي: ' + svc.value + ' — عيادة ' + loc.value + ' — ' + tim.value;
+  }
+  var WINDOWS={'شارع الطيران':['السبت أو الاثنين، 4-6 مساءً'],'عزبة شلبي':['بعد 7 مساءً (الأيام غير منشورة)']};
+  loc.addEventListener('change',function(){
+    var list=WINDOWS[loc.value]||[],keep=false;
+    tim.innerHTML='';
+    list.forEach(function(t){ var o=document.createElement('option'); o.value=t; o.textContent=t; tim.appendChild(o); });
+    out.textContent=line();
+  });
+  [svc,tim].forEach(function(s){ s.addEventListener('change',function(){ out.textContent=line(); }); });
+  go2.addEventListener('click',function(){
+    var txt=line();
+    out.innerHTML='<b>'+txt+'</b>';
+    window.open('https://wa.me/201002412307?text='+encodeURIComponent(txt),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>
